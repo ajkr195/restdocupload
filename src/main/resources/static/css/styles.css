@@ -1,0 +1,77 @@
+:root {
+    --sidebar-width: 270px;
+}
+
+@media (min-width: 992px) {
+    .sidebar-nav {
+        width: var(--sidebar-width);
+        min-width: var(--sidebar-width);
+        max-width: var(--sidebar-width);
+    }
+}
+
+.sidebar-nav .nav-link {
+    color: var(--bs-body-color);
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+    background-color: rgba(var(--bs-primary-rgb), 0.12);
+    color: var(--bs-primary);
+    font-weight: 500;
+}
+
+.sortable-col {
+    cursor: pointer;
+    user-select: none;
+    white-space: nowrap;
+}
+
+.sortable-col:hover {
+    background-color: rgba(var(--bs-primary-rgb), 0.08);
+}
+
+[data-bs-theme="dark"] .table-light {
+    --bs-table-bg: #2b3035;
+    --bs-table-color: #f8f9fa;
+    --bs-table-border-color: #373b3e;
+}
+
+.file-type-icon {
+    font-size: 1.35rem;
+    line-height: 1;
+}
+
+/* Custom Office Brand Icon Colors */
+.icon-word {
+    color: #185abd;
+}
+
+.icon-excel {
+    color: #107c41;
+}
+
+.icon-ppt {
+    color: #c43e1c;
+}
+
+.icon-pdf {
+    color: #dc3545;
+}
+
+.icon-image {
+    color: #0dcaf0;
+}
+
+[data-bs-theme="dark"] .icon-word {
+    color: #4b94ff;
+}
+
+[data-bs-theme="dark"] .icon-excel {
+    color: #33c481;
+}
+
+[data-bs-theme="dark"] .icon-ppt {
+    color: #ff704d;
+}
